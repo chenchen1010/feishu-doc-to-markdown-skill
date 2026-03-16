@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书文档转 Markdown"
+  short_description: "把飞书云文档链接导出为本地 Markdown 文件"
+  default_prompt: "Use $feishu-doc-to-markdown to export a Feishu or Lark doc/wiki link to local Markdown with images."
